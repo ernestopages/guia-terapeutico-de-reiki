@@ -193,7 +193,7 @@ const CFG = {
   SUPA_KEY: 'sb_publishable_mkRibeQMVu9fQ3eS1ZoiSA_uHwdsDoY'
 };
 const A = 'assets/';
-const PDF = {g0:'g0-84258a3f16.pdf',g1:'g1-a2aa88c5b6.pdf',g2:'g2-7549d70a58.pdf',g3:'g3-3498e8e864.pdf',g4:'g4-e1c817b14a.pdf',g5:'g5-5f3b0b9f6b.pdf',g6:'g6-ba96948921.pdf',b1:'b1-623a95a588.pdf',b2:'b2-193619f6f4.pdf',b3:'b3-b1d84eac46.pdf',b4:'b4-302e2ac9c3.pdf',b5:'b5-8731dc9e39.pdf',kit:'kit-74d778bae8.pdf',bar:'bar-b95d13992f.pdf',dia:'dia-19cd2eed7c.pdf',luc:'luc-e554a97474.pdf'};
+const PDF = {g0:'g0-84258a3f16.pdf',g1:'g1-a2aa88c5b6.pdf',g2:'g2-7549d70a58.pdf',g3:'g3-3498e8e864.pdf',g4:'g4-e1c817b14a.pdf',g5:'g5-5f3b0b9f6b.pdf',g6:'g6-ba96948921.pdf',b1:'b1-623a95a588.pdf',b2:'b2-193619f6f4.pdf',b3:'b3-b1d84eac46.pdf',b4:'b4-302e2ac9c3.pdf',b5:'b5-8731dc9e39.pdf',kit:'kit-74d778bae8.pdf',bar:'bar-b95d13992f.pdf',dia:'dia-19cd2eed7c.pdf',luc:'luc-e554a97474.pdf',lua:'lua-8e0fbaa018.pdf'};
 const it = (k, title, sub, name) => ({ id: k, title, sub, file: PDF[k], thumb: 't-' + k + '.webp', name: name || title });
 
 /* PRODUTOS. kind 'main' = o guia principal; 'bump'/'upsell' = os que podem ficar bloqueados.
@@ -229,6 +229,10 @@ const PRODUCTS = [
     desc: '27 cartas de mensagem e prática para a sua autoaplicação, suas sessões e o seu dia a dia.',
     price: 'R$ 12,90', old: 'R$ 27,00', buy: 'https://checkout.payt.com.br/ff5a48c1bc4c6216859c8fce35404342',
     blocks: [ { type: 'docs', title: 'Seu baralho', items: [ it('bar', 'Baralho do Reiki', '27 cartas para imprimir · 8 páginas', 'Baralho do Reiki') ] } ] },
+  { id: 'rk_lua', kind: 'bump', title: 'Calendário Lunar do Reiki 2027', cover: 'p-lua.webp',
+    desc: 'As 4 fases da lua de cada mês de 2027, uma prática de Reiki para cada fase e espaço para escrever.',
+    price: 'R$ 11,90', old: 'R$ 24,90', buy: 'https://checkout.payt.com.br/227d7db51b45ce98d16ecdcdde7ff173',
+    blocks: [ { type: 'docs', title: 'Seu calendário', items: [ it('lua', 'Calendário Lunar do Reiki 2027', 'Para imprimir · 18 páginas', 'Calendario Lunar do Reiki 2027') ] } ] },
   { id: 'rk_dia', kind: 'bump', title: 'Diário Terapêutico de 90 Dias', cover: 'p-dia3.webp',
     desc: '5 minutos por dia para acompanhar a sua energia, a sua prática de Reiki e a sua transformação.',
     price: 'R$ 9,90', old: 'R$ 19,90', buy: 'https://checkout.payt.com.br/b36ce1da01cee80259e4912fd7df0b7d',
