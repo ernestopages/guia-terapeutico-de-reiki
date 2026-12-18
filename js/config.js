@@ -6,8 +6,8 @@ window.CFG = {
   // Área de membros: quem volta ao upsell/downsell depois vai direto para cá
   MEMBERS_URL: "/membros/",
   // Checkouts Pix/cartão normal
-  CHECKOUT_UPSELL: "https://checkout.payt.com.br/5c708d0f58322beafabcd7d3925ad3af",
-  CHECKOUT_DOWNSELL: "https://checkout.payt.com.br/826fdf21b97dfe53ed03ba9deefe2fb7",
+  CHECKOUT_UPSELL: "https://guiasdaamanda.mycartpanda.com/checkout/215331916:1",
+  CHECKOUT_DOWNSELL: "https://guiasdaamanda.mycartpanda.com/checkout/215331917:1",
   // Segundo do vídeo em que o preço é falado e o botão aparece (upsell: VSL pronta, preço aos 3:34)
   REVEAL_UPSELL: 214,
   REVEAL_DOWNSELL: 0
