@@ -12,7 +12,7 @@
 
   // links de recusa e compra
   document.querySelectorAll('[data-go]').forEach(function (a) {
-    var dest = a.dataset.go === 'ACCESS' ? C.ACCESS_URL : a.dataset.go;
+    var dest = C.OCU_DECLINE ? C.OCU_DECLINE : (a.dataset.go === 'ACCESS' ? C.ACCESS_URL : a.dataset.go);
     a.href = dest + (dest.indexOf('http') === 0 ? '' : cleanQS());
     a.addEventListener('click', function () { var d = store(KEY) || {}; d.done = 1; store(KEY, d); });
   });
@@ -44,7 +44,7 @@
         var d = store(KEY) || {};
         if (d.buy) return;
         d.done = 1; store(KEY, d);
-        location.replace(page.back + cleanQS());
+        location.replace(C.OCU_DECLINE || (page.back + cleanQS()));
       });
     } catch (e) {}
   }

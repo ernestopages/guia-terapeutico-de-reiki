@@ -30,3 +30,21 @@ window.CFG = {
   } catch (e) { on = /[?&]cp=1/.test(location.search); }
   if (on) { C.CHECKOUT_UPSELL = CP.CHECKOUT_UPSELL; C.CHECKOUT_DOWNSELL = CP.CHECKOUT_DOWNSELL; C.CP = true; }
 })();
+
+/* CARTÃO NA CARTPANDA (One Click Upsell externo): quem chega com ?ocu=1 veio do funil da Cartpanda.
+   O botão de compra vira o "aceitar" de 1 clique (sem digitar o cartão) e o "Não, obrigada"
+   e o voltar do celular viram o "recusar" (a Cartpanda leva ao downsell e depois ao obrigado). */
+(function () {
+  var C = window.CFG;
+  if (!/[?&]ocu=1/.test(location.search)) return;
+  var B = "https://guiasdaamanda.mycartpanda.com/ex-ocu/next-offer/zbVPO1A2m4";
+  C.CHECKOUT_UPSELL = C.CHECKOUT_DOWNSELL = B + "?accepted=yes";
+  C.OCU_DECLINE = B + "?accepted=no";
+  C.OCU = true;
+  document.addEventListener('DOMContentLoaded', function () {
+    var s = document.createElement('script');
+    s.src = "https://assets.mycartpanda.com/cartx-ecomm-ui-assets/js/libs/ocu-external.js";
+    s.onload = function () { try { new OcuExternal(); } catch (e) {} };
+    document.body.appendChild(s);
+  });
+})();
